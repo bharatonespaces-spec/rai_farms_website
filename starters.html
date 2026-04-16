@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Delicious vegetarian and non-vegetarian starters at Rai Farms. From tandoori delights to crispy appetizers.">
+    <title>Starters - Rai Farms | Appetizers & Tandoori Specialties</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Contact Bar -->
+    <div class="contact-bar">
+        <a href="tel:9878002414">
+            📞 +91 98780 02414
+        </a>
+        <a href="https://wa.me/919878002414" target="_blank">
+            💬 WhatsApp Us
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html">
+            <img src="assets/logo.jpg" alt="Rai Farms Logo" class="nav-logo">
+        </a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="venue.html">The Venue</a></li>
+            <li><a href="service.html">Royal Service</a></li>
+            <li><a href="starters.html" class="active">Menu</a></li>
+            <li><a href="live-counters.html">Live Counters</a></li>
+            <li><a href="mocktails.html">Mocktails</a></li>
+            <li><a href="https://wa.me/919878002414" class="btn-gold"
+                    style="padding: 0.5rem 1.5rem; font-size: 0.9rem; color: #000;">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section class="section">
+            <h1 class="section-title">Delicious Starters</h1>
+            <p
+                style="text-align: center; font-size: 1.2rem; max-width: 800px; margin: 0 auto 3rem; color: var(--gold-light);">
+                Begin your celebration with our mouth-watering selection of starters. From traditional tandoori
+                specialties to contemporary fusion appetizers, each dish is crafted to perfection.
+            </p>
+
+            <!-- Category Tabs -->
+            <div class="category-tabs">
+                <button class="tab-btn active" onclick="showCategory('veg')">🥬 Vegetarian</button>
+                <button class="tab-btn" onclick="showCategory('nonveg')">🍗 Non-Vegetarian</button>
+            </div>
+
+            <!-- Vegetarian Starters -->
+            <div id="veg" class="food-gallery">
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Vegetarian Starters Platter">
+                    <div class="food-caption">
+                        <h3>Premium Veg Starters Platter</h3>
+                        <p>An exquisite assortment featuring paneer tikka, crispy vegetable pakoras, golden samosas, and
+                            stuffed mushrooms. Served with tangy mint chutney and tamarind sauce.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Paneer Tikka">
+                    <div class="food-caption">
+                        <h3>Tandoori Paneer Tikka</h3>
+                        <p>Succulent cubes of cottage cheese marinated in aromatic spices and grilled to perfection in
+                            the tandoor. A crowd favorite that melts in your mouth.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Vegetable Pakoras">
+                    <div class="food-caption">
+                        <h3>Crispy Mixed Vegetable Pakoras</h3>
+                        <p>Fresh vegetables dipped in spiced chickpea batter and deep-fried to golden perfection. Served
+                            hot with mint and tamarind chutneys.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Stuffed Mushrooms">
+                    <div class="food-caption">
+                        <h3>Cheese Stuffed Mushrooms</h3>
+                        <p>Button mushrooms filled with a delectable mixture of cheese, herbs, and spices, baked to
+                            perfection. A gourmet delight.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Hara Bhara Kabab">
+                    <div class="food-caption">
+                        <h3>Hara Bhara Kabab</h3>
+                        <p>Healthy and delicious patties made from spinach, green peas, and potatoes, shallow-fried to a
+                            crispy exterior with a soft, flavorful interior.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/veg-starters.png" alt="Corn Cheese Balls">
+                    <div class="food-caption">
+                        <h3>Golden Corn Cheese Balls</h3>
+                        <p>Crispy on the outside, gooey on the inside. Sweet corn and cheese balls that are irresistibly
+                            delicious, perfect for all ages.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Non-Vegetarian Starters -->
+            <div id="nonveg" class="food-gallery" style="display: none;">
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Non-Veg Starters Platter">
+                    <div class="food-caption">
+                        <h3>Royal Non-Veg Starters Platter</h3>
+                        <p>A magnificent spread featuring tandoori chicken, seekh kebabs, fish tikka, and chicken malai
+                            tikka. Garnished with fresh herbs and lemon wedges.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Tandoori Chicken">
+                    <div class="food-caption">
+                        <h3>Classic Tandoori Chicken</h3>
+                        <p>Tender chicken marinated in yogurt and traditional spices, cooked in the tandoor until
+                            perfectly charred. A timeless favorite.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Seekh Kebab">
+                    <div class="food-caption">
+                        <h3>Mutton Seekh Kebab</h3>
+                        <p>Minced mutton blended with aromatic spices and herbs, skewered and grilled to smoky
+                            perfection. Rich, flavorful, and absolutely divine.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Fish Tikka">
+                    <div class="food-caption">
+                        <h3>Amritsari Fish Tikka</h3>
+                        <p>Fresh fish marinated in a special blend of spices and gram flour, deep-fried until crispy. A
+                            Punjab specialty that's simply irresistible.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Chicken Malai Tikka">
+                    <div class="food-caption">
+                        <h3>Chicken Malai Tikka</h3>
+                        <p>Succulent chicken pieces marinated in cream, cheese, and mild spices, grilled to creamy
+                            perfection. Melt-in-your-mouth delicious.</p>
+                    </div>
+                </div>
+
+                <div class="food-item">
+                    <img src="assets/starters/nonveg-starters.png" alt="Chicken Wings">
+                    <div class="food-caption">
+                        <h3>Spicy Chicken Wings</h3>
+                        <p>Crispy chicken wings tossed in a spicy, tangy sauce. Perfect finger food that disappears in
+                            minutes at any gathering.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="highlight-box" style="margin-top: 3rem; text-align: center;">
+                <h3 style="color: var(--gold); margin-bottom: 1rem;">Customizable Menu Options</h3>
+                <p style="font-size: 1.15rem;">
+                    All starters can be customized to your taste preferences and dietary requirements. We use only the
+                    finest ingredients
+                    and traditional cooking methods to ensure authentic flavors. Contact us to create your perfect menu!
+                </p>
+            </div>
+        </section>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919878002414?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20the%20starters%20menu%20at%20Rai%20Farms."
+        class="floating-whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 Rai Farms - Celebrating Generations | Landra Road, Mohali, Chandigarh</p>
+        <p>Contact: <strong>9878002414</strong> | Managed by Mr. Muneesh Maggu & Mr. Balwinder Rana</p>
+    </footer>
+
+    <script>
+        function showCategory(category) {
+            // Hide all galleries
+            document.getElementById('veg').style.display = 'none';
+            document.getElementById('nonveg').style.display = 'none';
+
+            // Show selected gallery
+            document.getElementById(category).style.display = 'grid';
+
+            // Update active tab
+            const tabs = document.querySelectorAll('.tab-btn');
+            tabs.forEach(tab => tab.classList.remove('active'));
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>
